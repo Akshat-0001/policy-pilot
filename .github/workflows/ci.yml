@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    env:
+      PP_LLM_PROVIDER: offline   # CI runs without API keys
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - name: Unit and graph tests
+        run: pytest -q
+      - name: Build index
+        run: policy-pilot ingest
+      - name: Retrieval eval (fails on regression)
+        run: python evals/run_eval.py --mode retrieval
+      - name: End-to-end eval (fails on regression)
+        run: python evals/run_eval.py --mode full

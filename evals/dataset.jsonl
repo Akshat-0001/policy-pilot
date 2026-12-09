@@ -1,0 +1,16 @@
+{"id": "q01", "question": "What is the compulsory own damage deductible on MPC01?", "expected_sources": ["motor_product_spec"], "must_include": ["2,000"], "should_refuse": false}
+{"id": "q02", "question": "How long is the free-look period for private car policies?", "expected_sources": ["motor_product_spec"], "must_include": ["15 days"], "should_refuse": false}
+{"id": "q03", "question": "What NCB discount applies after 3 claim-free years?", "expected_sources": ["motor_rating_rules"], "must_include": ["35%"], "should_refuse": false}
+{"id": "q04", "question": "What is the driver age factor for a 22-year-old driver?", "expected_sources": ["motor_rating_rules"], "must_include": ["1.35"], "should_refuse": false}
+{"id": "q05", "question": "When is a police report number mandatory on a motor FNOL?", "expected_sources": ["claims_fnol"], "must_include": ["theft"], "should_refuse": false}
+{"id": "q06", "question": "How quickly must a new claim be acknowledged?", "expected_sources": ["claims_fnol"], "must_include": ["2 hours"], "should_refuse": false}
+{"id": "q07", "question": "Which motor claims qualify for fast-track processing?", "expected_sources": ["claims_fnol"], "must_include": ["50,000"], "should_refuse": false}
+{"id": "q08", "question": "Above what IDV is a motor proposal referred to an underwriter?", "expected_sources": ["uw_referral_rules"], "must_include": ["40,00,000"], "should_refuse": false}
+{"id": "q09", "question": "What is the burglary deductible on home contents cover?", "expected_sources": ["home_product_spec"], "must_include": ["5,000"], "should_refuse": false}
+{"id": "q10", "question": "What is the status of the HCT01 policy schedule template configuration item?", "expected_sources": ["config_db"], "must_include": ["blocked"], "should_refuse": false}
+{"id": "q11", "question": "Is HCT01 live yet, or what status is it in?", "expected_sources": ["config_db", "impl_decisions"], "must_include": ["uat"], "should_refuse": false}
+{"id": "q12", "question": "Is GST calculated in the rating engine or in billing?", "expected_sources": ["impl_decisions"], "must_include": ["billing"], "should_refuse": false}
+{"id": "q13", "question": "Who approves motor referrals with an IDV above INR 60,00,000?", "expected_sources": ["uw_referral_rules"], "must_include": ["senior underwriter"], "should_refuse": false}
+{"id": "q14", "question": "What commission do brokers get on travel insurance?", "expected_sources": [], "must_include": [], "should_refuse": true}
+{"id": "q15", "question": "What is the maximum sum insured for the TRV01 travel product?", "expected_sources": [], "must_include": [], "should_refuse": true}
+{"id": "q16", "question": "Who is the CEO of Northwind Mutual?", "expected_sources": [], "must_include": [], "should_refuse": true}

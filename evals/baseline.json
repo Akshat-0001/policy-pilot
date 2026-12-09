@@ -1,0 +1,11 @@
+{
+  "retrieval:retrieval": {
+    "retrieval_recall": 1.0
+  },
+  "full:offline:extractive": {
+    "retrieval_recall": 1.0,
+    "answer_accuracy": 0.769,
+    "refusal_accuracy": 1.0,
+    "grounded_rate": 1.0
+  }
+}
